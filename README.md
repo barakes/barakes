@@ -6,7 +6,7 @@ and a live site you can open right now.
 
 **Main tools:** Java · Spring Boot · PostgreSQL · WebSocket · Docker · GitHub Actions
 
-**Also:** C# / ASP.NET Core · Kotlin · JavaScript · React · C++ · bash
+**Also:** TypeScript · React · C# / ASP.NET Core · Kotlin · JavaScript · C++ · bash
 
 ---
 
@@ -44,6 +44,16 @@ presence is kept only in memory, and an account is needed only to keep the ladde
 `Java 25` `Spring Boot 4` `WebSocket` `PostgreSQL` `AES-256-GCM` `PWA`
 
 **[Live site](https://small-steps-elsi.onrender.com)** · [Code](https://github.com/barakes/neighbors)
+
+### 🧩 ViziNode
+A Hebrew data-structures visualizer for students preparing for the Mahat exam. Chains, binary trees,
+stacks and queues: 58 operations run step by step beside their Java code, with the call stack for
+recursion and items gliding between structures. Exam-style questions, share links for any example,
+and anonymous answer statistics kept by a small Spring Boot server.
+
+`TypeScript` `React` `SVG` `Vitest` `Java 25` `Spring Boot` `PostgreSQL` `Flyway`
+
+**[Live site](https://vizinode-app.onrender.com)** · [Code](https://github.com/barakes/ViziNode)
 
 ### 📚 StudyPilot
 An AI study assistant: upload your notes and get practice quizzes with AI-graded answers.
